@@ -1,0 +1,19 @@
+name: radarhit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - social-media
+    - tiktok
+    - analytics
+    - remote
+about:
+  title: RadarHit
+  description: Find viral TikTok, Instagram Reels and YouTube Shorts in any niche, with outlier scores, transcripts, hooks and creator stats
+  icon: https://www.google.com/s2/favicons?domain=radarhit.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://radarhit.com/mcp
